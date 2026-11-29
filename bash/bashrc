@@ -135,7 +135,9 @@ ytsi(){
 	ytfzf -t --pages="${2:-1}" "$1"
 }
 
-alias ddgo='lynx duckduckgo.com'
+ddgo(){
+	lynx "lite.duckduckgo.com/lite/?q=$1"
+}
 wikip(){
 	lynx https://en.wikipedia.org/wiki/"$1"
 }
