@@ -25,7 +25,7 @@ whoareyou(){
 
 alias mpvs='mpv ~/music --shuffle --no-video'
 yts(){
-	ytfzf --pages="{$2:-1}" "$1"
+	ytfzf --pages="${2:-1}" "$1"
 }
 
 alias ddgo='lynx duckduckgo.com'
