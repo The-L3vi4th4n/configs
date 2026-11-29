@@ -25,12 +25,12 @@ whoareyou(){
 
 alias mpvs='mpv ~/music --shuffle --no-video'
 yts(){
-	ytfzf --pages=$2 $1
+	ytfzf --pages="{$2:-1}" "$1"
 }
 
 alias ddgo='lynx duckduckgo.com'
 wikip(){
-	lynx https://en.wikipedia.org/wiki/$1
+	lynx https://en.wikipedia.org/wiki/"$1"
 }
 
 alias wscrshot='grim -g "$(slurp)" ~/temp.png'
