@@ -16,7 +16,7 @@ charhp(){
 	local cmd="${1:-all}"
 	
 	if [ $cmd = "charhp" ] || [ $cmd = "all" ]; then
-		echo "charhp     : used to find help for all or a specific tool in case you frgt"
+		echo "charhp     : used to find help for all or a specific tool in case you frgt from the bash tools I wrote myself. for other tools use man or tldr or even both"
 		echo "e.g.       : charhp charhp"
 	fi
 
@@ -61,7 +61,7 @@ charhp(){
 	fi
 
 	if [ $cmd = "xscrshot" ] || [ $cmd = "all" ]; then
-		echo "xscrshot   : wscrshot for XORG and stuff"
+		echo "xscrshot   : take a screenshot on X11 and save it to both ~/temp.png and to your clipboard"
 		echo "e.g.       : xscrshot"
 	fi
 
