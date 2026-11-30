@@ -110,6 +110,11 @@ charhp(){
 		echo "e.g.       : gitdcached"
 	fi
 
+	if [ $cmd = "gitcsz" ] || [ $cmd = "all" ]; then
+		echo "gitcsz     : finds the amount of commits up till the current branch"
+		echo "e.g.       : gitscz"
+	fi
+
 	if [ $cmd = "treesz" ] || [ $cmd = "all" ]; then
 		echo "treesz     : find the size of something(e.g. 4 directories and 54 files) using tree and tail"
 		echo "e.g.       : treesz ~/path/to/folder"
@@ -155,6 +160,7 @@ alias lsuman='pacman -Qent'
 
 alias gitstats='git log --oneline --stat --graph --decorate'
 alias gitdcached='git diff --cached'
+alias gitcsz='git log --oneline | wc -l'
 
 treesz(){
 	tree "$1" | tail -1
