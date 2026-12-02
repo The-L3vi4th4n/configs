@@ -19,6 +19,8 @@ charhp(){
 		echo "charhp     : used to find help for all or a specific tool in case you frgt from the bash tools I wrote myself. for other tools use man or tldr or even both"
 		if [ $cmd != "ls" ]; then
 			echo "e.g.       : charhp charhp"
+			echo "             charhp ls"
+			echo "             charhp all"
 		fi
 	fi
 
@@ -161,6 +163,13 @@ charhp(){
 			echo "e.g.       : treesz ~/path/to/folder"
 		fi
 	fi
+
+	if [ $cmd = "blueset" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
+		echo "blueset     : stop and reset bluetooth with systemctl"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : blueset"
+		fi
+	fi
 }
 
 alias justfetch='hyfetch || (echo -e "\033[F\033[F" && fastfetch) || (echo -e "\033[F\033[F" && neofetch)'
@@ -206,4 +215,11 @@ alias gitcsz='git log --oneline | wc -l'
 
 treesz(){
 	tree "$1" | tail -1
+}
+
+blueset(){
+	echo "stoping bluetooth"
+	sudo systemctl stop bluetooth
+	echo "restaring bluetooth"
+	sudo systemctl restart bluetooth
 }
