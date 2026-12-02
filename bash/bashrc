@@ -165,7 +165,7 @@ charhp(){
 	fi
 
 	if [ $cmd = "blueset" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "blueset     : stop and reset bluetooth with systemctl"
+		echo "blueset    : stop and reset bluetooth with systemctl"
 		if [ $cmd != "ls" ]; then
 			echo "e.g.       : blueset"
 		fi
