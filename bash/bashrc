@@ -15,109 +15,151 @@ export PATH="$PATH:/home/CharredLeviathan/.local/bin"
 charhp(){
 	local cmd="${1:-all}"
 	
-	if [ $cmd = "charhp" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "charhp" ] || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "charhp     : used to find help for all or a specific tool in case you frgt from the bash tools I wrote myself. for other tools use man or tldr or even both"
-		echo "e.g.       : charhp charhp"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : charhp charhp"
+		fi
 	fi
 
-	if [ $cmd = "justfetch" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "justfetch" ] || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "justfetch  : a tool that runs hyfetch with a fallback to fastfetch and another fallback to neofetch(for whatever reason)"
-		echo "e.g.       : justfetch"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : justfetch"
+		fi
 	fi
 
-	if [ $cmd = "whoareyou" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "whoareyou" ] || [ $cmd = "ls" ]|| [ $cmd = "all" ]; then
 		echo "whoareyou  : echos 'a UNIX based system' and underlines it and calls justfetch"
-		echo "e.g.       : whoareyou"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : whoareyou"
+		fi
 	fi
 
-	if [ $cmd = "mpvs" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "mpvs" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "mpvs       : plays the music files in music with shuffle and also no video"
-		echo "e.g.       : mpvs"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : mpvs"
+		fi
 	fi
 
-	if [ $cmd = "yts" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "yts" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "yts        : search youtube in the terminal and explicitly tell the number of pages to load"
-		echo "e.g.       : yts 'cicada good kid' 4"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : yts 'cicada good kid' 4"
+		fi
 	fi
 
-	if [ $cmd = "ytsi" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "ytsi" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "ytsi       : yts + the video's thumbnails"
-		echo "e.g.       : ytsi '3blue1brown' 4"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : ytsi '3blue1brown' 4"
+		fi
 	fi
 
-	if [ $cmd = "ddgo" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "ddgo" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "ddgo       : use duckduckgo directly with lynx"
-		echo "e.g.       : ddgo 'pacman'"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : ddgo 'pacman'"
+		fi
 	fi
 
-	if [ $cmd = "wikip" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "wikip" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "wikip      : search wikipedia directly with lynx"
-		echo "e.g.       : wikip 'minecraft'"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : wikip 'minecraft'"
+		fi
 	fi
 
-	if [ $cmd = "wscrshot" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "wscrshot" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "wscrshot   : take a screenshot on wayland and save it to ~/temp.png"
-		echo "e.g.       : wscrshot"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : wscrshot"
+		fi
 	fi
 
-	if [ $cmd = "xscrshot" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "xscrshot" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "xscrshot   : take a screenshot on X11 and save it to both ~/temp.png and to your clipboard"
-		echo "e.g.       : xscrshot"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : xscrshot"
+		fi
 	fi
 
-	if [ $cmd = "updman" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "updman" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "updman     : update pacman packages"
-		echo "e.g.       : updman"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : updman"
+		fi
 	fi
 
-	if [ $cmd = "updfman" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "updfman" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "updfman    : updman but forced"
-		echo "e.g.       : updfman"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : updfman"
+		fi
 	fi
 
-	if [ $cmd = "rmaman" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "rmaman" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "rmaman     : remove a package installed with pacman"
-		echo "e.g.       : rmaman emacs"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : rmaman emacs"
+		fi
 	fi
 
-	if [ $cmd = "rmoman" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "rmoman" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "rmoman     : remove all orphaned pacman packages"
-		echo "e.g.       : rmoman"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : rmoman"
+		fi
 	fi
 
-	if [ $cmd = "lsaman" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "lsaman" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "lsaman     : list all packages installed with pacman"
-		echo "e.g.       : lsaman"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : lsaman"
+		fi
 	fi
 
-	if [ $cmd = "lseman" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "lseman" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "lseman     : list all explicitly installed pacman packages"
-		echo "e.g.       : lseman"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : lseman"
+		fi
 	fi
 
-	if [ $cmd = "lsuman" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "lsuman" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "lsuman     : list all user installed pacman packages(are not dependencies)"
-		echo "e.g.       : lsuman"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : lsuman"
+		fi
 	fi
 
-	if [ $cmd = "gitstats" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "gitstats" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "gitstats   : runs a specialized git log thing"
-		echo "e.g.       : gitstats"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : gitstats"
+		fi
 	fi
 
-	if [ $cmd = "gitdcached" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "gitdcached" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "gitdcached : shows the cached diff with git"
-		echo "e.g.       : gitdcached"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : gitdcached"
+		fi
 	fi
 
-	if [ $cmd = "gitcsz" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "gitcsz" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "gitcsz     : finds the amount of commits up till the current branch"
-		echo "e.g.       : gitscz"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : gitscz"
+		fi
 	fi
 
-	if [ $cmd = "treesz" ] || [ $cmd = "all" ]; then
+	if [ $cmd = "treesz" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "treesz     : find the size of something(e.g. 4 directories and 54 files) using tree and tail"
-		echo "e.g.       : treesz ~/path/to/folder"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : treesz ~/path/to/folder"
+		fi
 	fi
 }
 
