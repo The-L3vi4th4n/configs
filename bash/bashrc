@@ -12,6 +12,8 @@ PS1='[\u@\h \W]\$ '
 # Created by `pipx` on 2026-11-06 15:00:17
 export PATH="$PATH:/home/CharredLeviathan/.local/bin"
 
+set -o vi
+
 charhp(){
 	local cmd="${1:-all}"
 	
