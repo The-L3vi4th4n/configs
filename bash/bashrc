@@ -89,6 +89,20 @@ charhp(){
 		fi
 	fi
 
+	if [ $cmd = "wscrrec" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
+		echo "wscrrec    : record your screen on wayland and save it to ~/temp.png"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : wscrrec"
+		fi
+	fi
+
+	if [ $cmd = "wscrarec" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
+		echo "wscrarec   : record your screen and audio on wayland and save it to ~/temp.png"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : wscrarec"
+		fi
+	fi
+
 	if [ $cmd = "updman" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "updman     : update pacman packages"
 		if [ $cmd != "ls" ]; then
@@ -202,6 +216,13 @@ wikip(){
 
 alias wscrshot='grim -g "$(slurp)" ~/temp.png'
 alias xscrshot='maim --select | tee ~/temp.png | xclip -selection clipboard -target image/png'
+
+wscrrec(){
+	wf-recorder --geometry "$(slurp)" --file ~/temp.mp4
+}
+wscrarec(){
+	wf-recorder --geometry "$(slurp)" --audio --file ~/temp.mp4
+}
 
 alias updman='sudo pacman -Syu'
 alias updfman='sudo pacman -Syyu'
