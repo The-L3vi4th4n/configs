@@ -186,6 +186,13 @@ charhp(){
 			echo "e.g.       : blueset"
 		fi
 	fi
+
+	if [ $cmd = "imgdrw" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
+		echo "imgdrw     : draw an image to the screen using chafa"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : imgdrw temp.png"
+		fi
+	fi
 }
 
 alias justfetch='hyfetch || (echo -e "\033[F\033[F" && fastfetch) || (echo -e "\033[F\033[F" && neofetch)'
@@ -245,4 +252,8 @@ blueset(){
 	sudo systemctl stop bluetooth
 	echo "restaring bluetooth"
 	sudo systemctl restart bluetooth
+}
+
+imgdrw(){
+	chafa --colors full $1
 }
