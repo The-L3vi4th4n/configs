@@ -167,9 +167,10 @@ charhp(){
 	fi
 
 	if [ $cmd = "gitcsz" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "gitcsz     : finds the amount of commits up till the current branch"
+		echo "gitcsz     : finds the amount of commits up till the current branch or for a file"
 		if [ $cmd != "ls" ]; then
 			echo "e.g.       : gitscz"
+			echo "             gitscz README.md"
 		fi
 	fi
 
@@ -241,7 +242,9 @@ alias lsuman='pacman -Qent'
 
 alias gitstats='git log --oneline --stat --graph --decorate'
 alias gitdcached='git diff --cached'
-alias gitcsz='git log --oneline | wc -l'
+gitcsz(){
+	git log --oneline ${1:-.} | wc -l
+}
 
 treesz(){
 	tree "$1" | tail -1
