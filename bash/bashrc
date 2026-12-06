@@ -194,6 +194,20 @@ charhp(){
 			echo "e.g.       : imgdrw temp.png"
 		fi
 	fi
+
+	if [ $cmd = "vimd" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
+		echo "vimd       : open vim with default settings"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : vimd ~/.bashrc"
+		fi
+	fi
+	
+	if [ $cmd = "vimb" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
+		echo "vimb       : open vim with default settings and binary mode"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : vimb ~/.bashrc"
+		fi
+	fi
 }
 
 alias justfetch='hyfetch || (echo -e "\033[F\033[F" && fastfetch) || (echo -e "\033[F\033[F" && neofetch)'
@@ -259,4 +273,12 @@ blueset(){
 
 imgdrw(){
 	chafa --colors full $1
+}
+
+vimd(){
+	vim --clean $1
+}
+
+vimb(){
+	vim --clean -b $1
 }
