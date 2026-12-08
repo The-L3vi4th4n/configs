@@ -47,6 +47,13 @@ charhp(){
 		fi
 	fi
 
+	if [ $cmd = "cicada" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
+		echo "cicada     : plays the Good Kid song Cicada. I am keeping this as a gig from BFP"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.       : cicada"
+		fi
+	fi
+
 	if [ $cmd = "yts" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "yts        : search youtube in the terminal and explicitly tell the number of pages to load"
 		if [ $cmd != "ls" ]; then
@@ -222,6 +229,7 @@ whoareyou(){
 }
 
 alias mpvs='mpv ~/music --shuffle --no-video'
+alias cicada='mpv https://www.youtube.com/watch?v=ghEpW5vgCJc'
 yts(){
 	ytfzf --pages="${2:-1}" "$1"
 }
