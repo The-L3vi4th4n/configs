@@ -30,8 +30,10 @@ charhp(){
 		echo "fetchyfetch : a fastfetch wrapper that works if you compile FetchyFetch.c from Stupid-Stuff into ~/.local/bin/ff . I don't expect anybody would need this but I added it cuz y not"
 		if [ $cmd != "ls" ]; then
 			echo "e.g.        : fetchyfetch"
-			echo "              fetchyfetch trans"
-			echo "              fetchyfetch aroace 2"
+			echo "              fetchyfetch lesbian"
+			echo "              fetchyfetch pride 2"
+			echo "              fetchyfetch aroace 6 templeOS"
+			echo "              fetchyfetch trans 2 asahi 42"
 		fi
 	fi
 
@@ -227,7 +229,7 @@ charhp(){
 }
 
 fetchyfetch(){
-	ff "$(fastfetch)" $1 38 $2
+	ff "$(fastfetch --logo ${3:-arch})" "${1:-trans}" ${4:-38} "${2:-1}"
 }
 
 alias justfetch='fetchyfetch || (echo -e "\033[F\033[F" && hyfetch) || (echo -e "\033[F\033[F" && fastfetch) || (echo -e "\033[F\033[F" && neofetch)'
