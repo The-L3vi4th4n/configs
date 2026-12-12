@@ -18,206 +18,215 @@ charhp(){
 	local cmd="${1:-all}"
 	
 	if [ $cmd = "charhp" ] || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "charhp     : used to find help for all or a specific tool in case you frgt from the bash tools I wrote myself. for other tools use man or tldr or even both"
+		echo "charhp      : used to find help for all or a specific tool in case you frgt from the bash tools I wrote myself. for other tools use man or tldr or even both"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : charhp charhp"
-			echo "             charhp ls"
-			echo "             charhp all"
+			echo "e.g.        : charhp charhp"
+			echo "              charhp ls"
+			echo "              charhp all"
+		fi
+	fi
+
+	if [ $cmd = "fetchyfetch" ] || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
+		echo "fetchyfetch : a fastfetch wrapper that works if you compile FetchyFetch.c from Stupid-Stuff into ~/.local/bin/ff . I don't expect anybody would need this but I added it cuz y not"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.        : fetchyfetch"
 		fi
 	fi
 
 	if [ $cmd = "justfetch" ] || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "justfetch  : a tool that runs hyfetch with a fallback to fastfetch and another fallback to neofetch(for whatever reason)"
+		echo "justfetch   : a tool that runs hyfetch with a fallback to fastfetch and another fallback to neofetch(for whatever reason)"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : justfetch"
+			echo "e.g.        : justfetch"
 		fi
 	fi
 
 	if [ $cmd = "whoareyou" ] || [ $cmd = "ls" ]|| [ $cmd = "all" ]; then
-		echo "whoareyou  : echos 'a UNIX based system' and underlines it and calls justfetch"
+		echo "whoareyou   : echos 'a UNIX based system' and underlines it and calls justfetch"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : whoareyou"
+			echo "e.g.        : whoareyou"
 		fi
 	fi
 
 	if [ $cmd = "mpvs" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "mpvs       : plays the music files in music with shuffle and also no video"
+		echo "mpvs        : plays the music files in music with shuffle and also no video"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : mpvs"
+			echo "e.g.        : mpvs"
 		fi
 	fi
 
 	if [ $cmd = "cicada" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "cicada     : plays the Good Kid song Cicada. I am keeping this as a gig from BFP"
+		echo "cicada      : plays the Good Kid song Cicada. I am keeping this as a gig from BFP"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : cicada"
+			echo "e.g.        : cicada"
 		fi
 	fi
 
 	if [ $cmd = "yts" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "yts        : search youtube in the terminal and explicitly tell the number of pages to load"
+		echo "yts         : search youtube in the terminal and explicitly tell the number of pages to load"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : yts 'cicada good kid' 4"
+			echo "e.g.        : yts 'cicada good kid' 4"
 		fi
 	fi
 
 	if [ $cmd = "ytsi" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "ytsi       : yts + the video's thumbnails"
+		echo "ytsi        : yts + the video's thumbnails"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : ytsi '3blue1brown' 4"
+			echo "e.g.        : ytsi '3blue1brown' 4"
 		fi
 	fi
 
 	if [ $cmd = "ddgo" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "ddgo       : use duckduckgo directly with lynx"
+		echo "ddgo        : use duckduckgo directly with lynx"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : ddgo 'pacman'"
+			echo "e.g.        : ddgo 'pacman'"
 		fi
 	fi
 
 	if [ $cmd = "wikip" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "wikip      : search wikipedia directly with lynx"
+		echo "wikip       : search wikipedia directly with lynx"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : wikip 'minecraft'"
+			echo "e.g.        : wikip 'minecraft'"
 		fi
 	fi
 
 	if [ $cmd = "wscrshot" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "wscrshot   : take a screenshot on wayland and save it to ~/temp.png"
+		echo "wscrshot    : take a screenshot on wayland and save it to ~/temp.png"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : wscrshot"
+			echo "e.g.        : wscrshot"
 		fi
 	fi
 
 	if [ $cmd = "xscrshot" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "xscrshot   : take a screenshot on X11 and save it to both ~/temp.png and to your clipboard"
+		echo "xscrshot    : take a screenshot on X11 and save it to both ~/temp.png and to your clipboard"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : xscrshot"
+			echo "e.g.        : xscrshot"
 		fi
 	fi
 
 	if [ $cmd = "wscrrec" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "wscrrec    : record your screen on wayland and save it to ~/temp.png"
+		echo "wscrrec     : record your screen on wayland and save it to ~/temp.png"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : wscrrec"
+			echo "e.g.        : wscrrec"
 		fi
 	fi
 
 	if [ $cmd = "wscrarec" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "wscrarec   : record your screen and audio on wayland and save it to ~/temp.png"
+		echo "wscrarec    : record your screen and audio on wayland and save it to ~/temp.png"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : wscrarec"
+			echo "e.g.        : wscrarec"
 		fi
 	fi
 
 	if [ $cmd = "updman" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "updman     : update pacman packages"
+		echo "updman      : update pacman packages"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : updman"
+			echo "e.g.        : updman"
 		fi
 	fi
 
 	if [ $cmd = "updfman" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "updfman    : updman but forced"
+		echo "updfman     : updman but forced"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : updfman"
+			echo "e.g.        : updfman"
 		fi
 	fi
 
 	if [ $cmd = "rmaman" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "rmaman     : remove a package installed with pacman"
+		echo "rmaman      : remove a package installed with pacman"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : rmaman emacs"
+			echo "e.g.        : rmaman emacs"
 		fi
 	fi
 
 	if [ $cmd = "rmoman" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "rmoman     : remove all orphaned pacman packages"
+		echo "rmoman      : remove all orphaned pacman packages"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : rmoman"
+			echo "e.g.        : rmoman"
 		fi
 	fi
 
 	if [ $cmd = "lsaman" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "lsaman     : list all packages installed with pacman"
+		echo "lsaman      : list all packages installed with pacman"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : lsaman"
+			echo "e.g.        : lsaman"
 		fi
 	fi
 
 	if [ $cmd = "lseman" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "lseman     : list all explicitly installed pacman packages"
+		echo "lseman      : list all explicitly installed pacman packages"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : lseman"
+			echo "e.g.        : lseman"
 		fi
 	fi
 
 	if [ $cmd = "lsuman" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "lsuman     : list all user installed pacman packages(are not dependencies)"
+		echo "lsuman      : list all user installed pacman packages(are not dependencies)"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : lsuman"
+			echo "e.g.        : lsuman"
 		fi
 	fi
 
 	if [ $cmd = "gitstats" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "gitstats   : runs a specialized git log thing"
+		echo "gitstats    : runs a specialized git log thing"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : gitstats"
+			echo "e.g.        : gitstats"
 		fi
 	fi
 
 	if [ $cmd = "gitdcached" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "gitdcached : shows the cached diff with git"
+		echo "gitdcached  : shows the cached diff with git"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : gitdcached"
+			echo "e.g.        : gitdcached"
 		fi
 	fi
 
 	if [ $cmd = "gitcsz" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "gitcsz     : finds the amount of commits up till the current branch or for a file"
+		echo "gitcsz      : finds the amount of commits up till the current branch or for a file"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : gitscz"
-			echo "             gitscz README.md"
+			echo "e.g.        : gitscz"
+			echo "              gitscz README.md"
 		fi
 	fi
 
 	if [ $cmd = "treesz" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "treesz     : find the size of something(e.g. 4 directories and 54 files) using tree and tail"
+		echo "treesz      : find the size of something(e.g. 4 directories and 54 files) using tree and tail"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : treesz ~/path/to/folder"
+			echo "e.g.        : treesz ~/path/to/folder"
 		fi
 	fi
 
 	if [ $cmd = "blueset" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "blueset    : stop and reset bluetooth with systemctl"
+		echo "blueset     : stop and reset bluetooth with systemctl"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : blueset"
+			echo "e.g.        : blueset"
 		fi
 	fi
 
 	if [ $cmd = "imgdrw" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "imgdrw     : draw an image to the screen using chafa"
+		echo "imgdrw      : draw an image to the screen using chafa"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : imgdrw temp.png"
+			echo "e.g.        : imgdrw temp.png"
 		fi
 	fi
 
 	if [ $cmd = "vimd" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "vimd       : open vim with default settings"
+		echo "vimd        : open vim with default settings"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : vimd ~/.bashrc"
+			echo "e.g.        : vimd ~/.bashrc"
 		fi
 	fi
 	
 	if [ $cmd = "vimb" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
-		echo "vimb       : open vim with default settings and binary mode"
+		echo "vimb        : open vim with default settings and binary mode"
 		if [ $cmd != "ls" ]; then
-			echo "e.g.       : vimb ~/.bashrc"
+			echo "e.g.        : vimb ~/.bashrc"
 		fi
 	fi
 }
 
-alias justfetch='hyfetch || (echo -e "\033[F\033[F" && fastfetch) || (echo -e "\033[F\033[F" && neofetch)'
+alias fetchyfetch='ff "$(fastfetch)"'
+
+alias justfetch='fetchyfetch || (echo -e "\033[F\033[F" && hyfetch) || (echo -e "\033[F\033[F" && fastfetch) || (echo -e "\033[F\033[F" && neofetch)'
 
 whoareyou(){
 	echo "
