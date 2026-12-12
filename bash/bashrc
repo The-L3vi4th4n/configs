@@ -224,7 +224,7 @@ charhp(){
 	fi
 }
 
-alias fetchyfetch='ff "$(fastfetch)"'
+alias fetchyfetch='ff "$(fastfetch)" trans'
 
 alias justfetch='fetchyfetch || (echo -e "\033[F\033[F" && hyfetch) || (echo -e "\033[F\033[F" && fastfetch) || (echo -e "\033[F\033[F" && neofetch)'
 
