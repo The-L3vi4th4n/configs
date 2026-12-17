@@ -203,8 +203,8 @@ charhp(){
 	if [ "$cmd" = "git sigcom" ]  || [ "$cmd" = "ls" ] || [ "$cmd" = "all" ]; then
 		echo "git sigcom    : commits automatically with -S and -s to ensure you don't frgt to use them"
 		if [ "$cmd" != "ls" ]; then
-			echo "e.g.          : git sigcom 'fixed a typo'"
-			echo "                git sigcom \"made XXX\" \"I nade XXX. It can ... and works like ...\""
+			echo "e.g.          : git sigcom -m 'fixed a typo'"
+			echo "                git sigcom -m \"title\" -m \"info\""
 		fi
 	fi
 
@@ -317,16 +317,12 @@ git() {
 		tmep='y'
 	fi
 	if [ "$1" = "sigcom" ]; then
-		if [ $# -gt 2 ]; then
-			command git commit -S -s -m "$2" -m "$3"
-		fi
-		if [ $# -le 2 ]; then
-			command git commit -S -s -m "$2"
-		fi
+		shift
+		command git commit -S -s "$@"
 		tmep='y'
 	fi
 	if [ $tmep = 'n' ]; then
-		command git "$@"
+		command git $@
 	fi
 }
 
