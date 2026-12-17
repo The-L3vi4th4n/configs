@@ -260,6 +260,7 @@ whoareyou(){
 }
 
 alias mpvs='mpv ~/music --shuffle --no-video'
+alias mpvt='mpvs 2>/dev/null 1>/dev/null &'
 alias cicada='mpv https://www.youtube.com/watch?v=ghEpW5vgCJc'
 yts(){
 	ytfzf --pages="${2:-1}" "$1"
