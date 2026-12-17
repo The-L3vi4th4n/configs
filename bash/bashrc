@@ -192,6 +192,14 @@ charhp(){
 		fi
 	fi
 
+	if [ $cmd = "gitsigcom" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
+		echo "gitsigcom   : commits automatically with -S and -s to ensure you don't frgt to use them"
+		if [ $cmd != "ls" ]; then
+			echo "e.g.        : gitsigcom 'fixed a typo'"
+			echo "              gitsigcom 'made XXX' 'I nade XXX. It can ... and works like ..."
+		fi
+	fi
+
 	if [ $cmd = "treesz" ]  || [ $cmd = "ls" ] || [ $cmd = "all" ]; then
 		echo "treesz      : find the size of something(e.g. 4 directories and 54 files) using tree and tail"
 		if [ $cmd != "ls" ]; then
@@ -281,6 +289,13 @@ alias gitstats='git log --oneline --stat --graph --decorate'
 alias gitdcached='git diff --cached'
 gitcsz(){
 	git log --oneline ${1:-.} | wc -l
+}
+gitsigcom(){
+	if [ $# -gt 1 ]; then
+		git commit -S -s -m "$1" -m "$2"
+	else
+		git commit -S -s -m "$1"
+	fi
 }
 
 treesz(){
