@@ -18,7 +18,7 @@ charhp(){
 
 	local cmd="${1:-all}"
 	if [ "$1" = "fzf" ]; then
-		charhp ls | fzf
+		charhp ls | fzf -e +s
 	else
 		shift
 		if [ $# -ge 1 ]; then
