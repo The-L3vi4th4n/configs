@@ -66,6 +66,13 @@ charhp(){
 		fi
 	fi
 
+	if [ "$cmd" = "mpvt" ]  || [ "$cmd" = "ls" ] || [ "$cmd" = "all" ]; then
+		echo "mpvt          : plays the music files in music with shuffle and also no video. also makes it a background process and hides all text outputed so you can run it in the tty which is very comfy and fun"
+		if [ "$cmd" != "ls" ]; then
+			echo "e.g.          : mpvt"
+		fi
+	fi
+
 	if [ "$cmd" = "cicada" ]  || [ "$cmd" = "ls" ] || [ "$cmd" = "all" ]; then
 		echo "cicada        : plays the Good Kid song Cicada. I am keeping this as a gig from BFP"
 		if [ "$cmd" != "ls" ]; then
