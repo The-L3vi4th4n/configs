@@ -49,7 +49,7 @@ output eDP-1 scale 1
 #
 input type:touchpad {
    dwt disabled
-   tap enabled
+   tap disabled
    natural_scroll disabled
    middle_emulation disabled
    }
