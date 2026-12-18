@@ -331,7 +331,11 @@ git() {
 	fi
 	if [ "$1" = "sigcom" ]; then
 		shift
-		command git commit -S -s "$@"
+		if ls -a $(command git rev-parse --show-toplevel) | grep .swp; then
+			echo "swap files found(location based of the git root)! please check on them before continuing"
+		else
+			command git commit -S -s "$@"
+		fi
 		tmep='y'
 	fi
 	if [ $tmep = 'n' ]; then
